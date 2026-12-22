@@ -18,14 +18,14 @@
 	},
 	"devDependencies": {
 		"@eslint/js": "^9.38.0",
-		"@wordpress/scripts": "^27.8.0",
+		"@wordpress/scripts": "^38.0.1",
 		"eslint": "^8.57.1",
 		"eslint-plugin-react": "^7.37.5",
 		"globals": "^16.4.0"
 	},
 	"dependencies": {
-		"@wordpress/components": "^27.5.0",
-		"@wordpress/core-data": "^6.34.0",
+		"@wordpress/components": "^45.2.1",
+		"@wordpress/core-data": "^9.4.1",
 		"@wordpress/element": "^5.34.0",
 		"@wordpress/i18n": "^4.57.0"
 	},
